@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Paws & Steps Dog Walking</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #f9fafb;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4CAF50, #81C784);
+      color: white;
+      padding: 4rem 1.5rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.8rem 1.8rem;
+      background: white;
+      color: #4CAF50;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 30px;
+    }
+
+    section {
+      padding: 3rem 1.5rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #4CAF50;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+    }
+
+    .pricing {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .price-box {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 2rem;
+      text-align: center;
+      border: 2px solid #e0e0e0;
+    }
+
+    .price {
+      font-size: 2rem;
+      color: #4CAF50;
+      margin: 1rem 0;
+    }
+
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    footer p {
+      margin: 0.3rem 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Paws & Steps 🐾</h1>
+  <p>Reliable, loving dog walking so your best friend stays happy, healthy, and exercised.</p>
+  <a href="#contact" class="btn">Book a Walk</a>
+</header>
+
+<section>
+  <h2>Why Choose Us?</h2>
+  <div class="features">
+    <div class="card">
+      <h3>🐶 Loving Care</h3>
+      <p>Your dog is treated like family on every walk.</p>
+    </div>
+    <div class="card">
+      <h3>⏰ Reliable</h3>
+      <p>On-time walks you can depend on, rain or shine.</p>
+    </div>
+    <div class="card">
+      <h3>📍 Local Walks</h3>
+      <p>Safe routes your dog already knows and loves.</p>
+    </div>
+    <div class="card">
+      <h3>📸 Photo Updates</h3>
+      <p>See your pup enjoying their walk while you’re away.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Simple Pricing</h2>
+  <div class="pricing">
+    <div class="price-box">
+      <h3>30-Minute Walk</h3>
+      <p class="price">$15</p>
+      <p>Perfect for quick exercise and potty breaks.</p>
+    </div>
+    <div class="price-box">
+      <h3>60-Minute Walk</h3>
+      <p class="price">$25</p>
+      <p>Great for high-energy dogs who love exploring.</p>
+    </div>
+    <div class="price-box">
+      <h3>Weekly Package</h3>
+      <p class="price">$90</p>
+      <p>5 walks per week — save money & stay consistent.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Get in Touch</h2>
+  <div class="card">
+    <p><strong>📞 Phone:</strong></p>
+    <p><strong>📧 Email:</strong> hello@pawsandgo0@gmail.com</p>
+    <p>Serving your neighborhood with care and wagging tails.</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Paws & Steps Dog Walking</p>
+  <p>Trusted walks. Happy tails. 🐕</p>
+</footer>
+
+</body>
+</html>
